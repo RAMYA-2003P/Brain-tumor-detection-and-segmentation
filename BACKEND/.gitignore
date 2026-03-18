@@ -1,0 +1,44 @@
+# Frontend
+node_modules/
+build/
+
+# Backend (Python / ML)
+__pycache__/
+*.pyc
+venv/
+
+# Model / Dataset (VERY IMPORTANT)
+*.h5
+*.pt
+*.pth
+dataset/
+
+# Others
+.env
+*.log
+
+
+# Model files
+*.h5
+*.pth
+
+# Notebooks
+*.ipynb
+
+# Env files
+.env
+
+# Node modules
+node_modules/
+
+# Build
+build/
+
+
+*.h5
+*.pth
+*.ipynb
+.env
+node_modules/
+build/
+dataset/

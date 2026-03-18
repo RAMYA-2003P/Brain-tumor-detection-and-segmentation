@@ -1,0 +1,142 @@
+
+
+
+/* Main Container */
+.login-container {
+  display: flex;
+  width: 80%;
+  margin: auto;
+  height: 90vh;
+  background: #f5f5f5;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Left Section: Login & Register Card */
+.login-card {
+  flex: 1;
+  padding: 40px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Right Section: Information Panel */
+.info-section {
+  flex: 1;
+  padding: 40px;
+  background: #e0f7fa;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.info-section h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.info-section p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Brain Tumor Image */
+.brain-image {
+  width: 40%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Form Elements */
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* Input Fields and Buttons: Same Size */
+.register-button{
+  width: 50%;
+  height: 50px; /* Same height for inputs and buttons */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box; /* Ensures padding doesn't affect size */
+  font-size: 16px;
+}
+
+
+.login-button
+ {
+  width: 60%;
+  height: 50px; /* Same height for inputs and buttons */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box; /* Ensures padding doesn't affect size */
+  font-size: 16px;
+}
+
+
+
+.form-input
+
+ {
+  width: 100%;
+  height: 50px; 
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+} 
+ 
+
+
+
+/* Buttons */
+.login-button,
+.register-button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+  transition: background 0.3s ease-in-out;
+}
+
+.login-button:hover,
+.register-button:hover {
+  background: #0056b3;
+}
+
+/* Error Message */
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Toggle Between Login & Register */
+.toggle-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.toggle-button {
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.toggle-button:hover {
+  text-decoration: underline;
+}
